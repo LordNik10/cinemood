@@ -52,7 +52,7 @@ const FilmSelector = () => {
 
   const getFilm = async () => {
     setIsGenerating(true);
-    const risposta = await fetch("http://localhost:5000/get-film", {
+    const risposta = await fetch(`${process.env.URL}/get-film`, {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
