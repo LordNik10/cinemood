@@ -7,7 +7,7 @@ id,film,genere,felicità,tristezza,voglia_ridere,voglia_piangere
 129,Spirited Away,Animation,0.3,0.9,0.1,1.0
 155,The Dark Knight,Drama,0.3,0.9,0.1,1.0
 19404,Dilwale Dulhania Le Jayenge,Comedy,0.9,0.1,1.0,0.0
-497,The Green Mile,Fantasy,0.3,0.9,0.2,1.0
+497,The Green Mile,Fantasy,0.3,0.9,0.1,1.0
 496243,Parasite,Comedy,0.9,0.1,1.0,0.0
 680,Pulp Fiction,Thriller,0.3,0.9,0.1,1.0
 122,The Lord of the Rings: The Return of the King,Adventure,0.3,0.9,0.1,1.0
@@ -91,9 +91,9 @@ id,film,genere,felicità,tristezza,voglia_ridere,voglia_piangere
 447362,Life in a Year,Drama,0.3,0.9,0.1,1.0
 504253,I Want to Eat Your Pancreas,Animation,0.3,0.9,0.1,1.0
 299534,Avengers: Endgame,Adventure,0.3,0.9,0.1,1.0
-995133,"The Boy, the Mole, the Fox and the Horse",Animation,0.3,0.9,0.1,1.0
 527641,Five Feet Apart,Romance,0.7,0.4,0.5,0.6
 508965,Klaus,Animation,0.3,0.9,0.1,1.0
+995133,"The Boy, the Mole, the Fox and the Horse",Animation,0.3,0.9,0.1,1.0
 299536,Avengers: Infinity War,Adventure,0.3,0.9,0.1,1.0
 25237,Come and See,Drama,0.3,0.9,0.1,1.0
 490132,Green Book,Drama,0.3,0.9,0.1,1.0
@@ -120,8 +120,8 @@ id,film,genere,felicità,tristezza,voglia_ridere,voglia_piangere
 1124,The Prestige,Drama,0.3,0.9,0.1,1.0
 522924,The Art of Racing in the Rain,Drama,0.3,0.9,0.1,1.0
 11324,Shutter Island,Drama,0.3,0.9,0.1,1.0
-284,The Apartment,Comedy,0.9,0.1,1.0,0.0
 92060,Michael Jackson's Thriller,Horror,0.1,0.3,0.1,0.4
+284,The Apartment,Comedy,0.9,0.1,1.0,0.0
 620683,My Mom Is a Character 3,Comedy,0.9,0.1,1.0,0.0
 313106,Doctor Who: The Day of the Doctor,Science Fiction,0.3,0.9,0.1,1.0
 324786,Hacksaw Ridge,Drama,0.3,0.9,0.1,1.0
@@ -129,9 +129,9 @@ id,film,genere,felicità,tristezza,voglia_ridere,voglia_piangere
 185,A Clockwork Orange,Science Fiction,0.3,0.9,0.1,1.0
 490,The Seventh Seal,Fantasy,0.3,0.9,0.1,1.0
 823219,Flow,Animation,0.3,0.9,0.1,1.0
+829402,Ultraman: Rising,Animation,0.3,0.9,0.1,1.0
 68718,Django Unchained,Drama,0.3,0.9,0.1,1.0
 851644,20th Century Girl,Romance,0.7,0.4,0.5,0.6
-829402,Ultraman: Rising,Animation,0.3,0.9,0.1,1.0
 77,Memento,Mystery,0.3,0.9,0.1,1.0
 361743,Top Gun: Maverick,Action,0.8,0.2,0.4,0.1
 26451,Investigation of a Citizen Above Suspicion,Drama,0.3,0.9,0.1,1.0
@@ -139,3 +139,143 @@ id,film,genere,felicità,tristezza,voglia_ridere,voglia_piangere
 629,The Usual Suspects,Drama,0.3,0.9,0.1,1.0
 18148,Tokyo Story,Drama,0.3,0.9,0.1,1.0
 812225,Black Clover: Sword of the Wizard King,Animation,0.3,0.9,0.1,1.0
+537061,Steven Universe: The Movie,TV Movie,0.3,0.9,0.1,1.0
+20941,Innocent Voices,Drama,0.3,0.9,0.1,1.0
+348,Alien,Horror,0.1,0.3,0.1,0.4
+111,Scarface,Action,0.8,0.2,0.4,0.1
+426,Vertigo,Mystery,0.3,0.9,0.1,1.0
+1422,The Departed,Drama,0.3,0.9,0.1,1.0
+489,Good Will Hunting,Drama,0.3,0.9,0.1,1.0
+289,Casablanca,Drama,0.3,0.9,0.1,1.0
+797,Persona,Drama,0.3,0.9,0.1,1.0
+10098,The Kid,Comedy,0.9,0.1,1.0,0.0
+592350,My Hero Academia: Heroes Rising,Animation,0.3,0.9,0.1,1.0
+556574,Hamilton,History,0.3,0.9,0.1,1.0
+399106,Piper,Family,0.3,0.9,0.1,1.0
+37165,The Truman Show,Comedy,0.9,0.1,1.0,0.0
+872,Singin' in the Rain,Comedy,0.9,0.1,1.0,0.0
+133919,Scenes from a Marriage,Drama,0.3,0.9,0.1,1.0
+693134,Dune: Part Two,Science Fiction,0.3,0.9,0.1,1.0
+517814,Capernaum,Drama,0.3,0.9,0.1,1.0
+606856,Togo,Adventure,0.3,0.9,0.1,1.0
+666,Central Station,Drama,0.3,0.9,0.1,1.0
+610892,Violet Evergarden: Eternity and the Auto Memory Doll,Drama,0.3,0.9,0.1,1.0
+81481,Silenced,Drama,0.3,0.9,0.1,1.0
+20914,My Friends,Comedy,0.9,0.1,1.0,0.0
+475557,Joker,Crime,0.3,0.9,0.1,1.0
+20334,The Shop Around the Corner,Comedy,0.9,0.1,1.0,0.0
+103,Taxi Driver,Crime,0.3,0.9,0.1,1.0
+9702,Bound by Honor,Crime,0.3,0.9,0.1,1.0
+422,8½,Drama,0.3,0.9,0.1,1.0
+1026227,There's Still Tomorrow,Drama,0.3,0.9,0.1,1.0
+280,Terminator 2: Judgment Day,Action,0.8,0.2,0.4,0.1
+810693,Jujutsu Kaisen 0,Animation,0.3,0.9,0.1,1.0
+600,Full Metal Jacket,Drama,0.3,0.9,0.1,1.0
+458220,Palmer,Drama,0.3,0.9,0.1,1.0
+500,Reservoir Dogs,Crime,0.3,0.9,0.1,1.0
+406997,Wonder,Family,0.3,0.9,0.1,1.0
+791373,Zack Snyder's Justice League,Action,0.8,0.2,0.4,0.1
+1398,Stalker,Science Fiction,0.3,0.9,0.1,1.0
+575813,Better Days,Drama,0.3,0.9,0.1,1.0
+3780,Red Beard,Drama,0.3,0.9,0.1,1.0
+935,Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb,Comedy,0.9,0.1,1.0,0.0
+398818,Call Me by Your Name,Romance,0.7,0.4,0.5,0.6
+600354,The Father,Drama,0.3,0.9,0.1,1.0
+531428,Portrait of a Lady on Fire,Drama,0.3,0.9,0.1,1.0
+614,Wild Strawberries,Drama,0.3,0.9,0.1,1.0
+100,"Lock, Stock and Two Smoking Barrels",Comedy,0.9,0.1,1.0,0.0
+996,Double Indemnity,Crime,0.3,0.9,0.1,1.0
+508442,Soul,Animation,0.3,0.9,0.1,1.0
+38288,"“The Shorts” by Aldo, Giovanni and Giacomo",Comedy,0.9,0.1,1.0,0.0
+19,Metropolis,Drama,0.3,0.9,0.1,1.0
+843,In the Mood for Love,Drama,0.3,0.9,0.1,1.0
+55823,The Great War,Comedy,0.9,0.1,1.0,0.0
+664767,Mortal Kombat Legends: Scorpion's Revenge,Animation,0.3,0.9,0.1,1.0
+10681,WALL·E,Animation,0.3,0.9,0.1,1.0
+795607,Green Snake,Animation,0.3,0.9,0.1,1.0
+411088,The Invisible Guest,Drama,0.3,0.9,0.1,1.0
+146233,Prisoners,Drama,0.3,0.9,0.1,1.0
+24382,Big Deal on Madonna Street,Comedy,0.9,0.1,1.0,0.0
+470044,The Hate U Give,Crime,0.3,0.9,0.1,1.0
+46738,Incendies,Drama,0.3,0.9,0.1,1.0
+239,Some Like It Hot,Comedy,0.9,0.1,1.0,0.0
+103663,The Hunt,Drama,0.3,0.9,0.1,1.0
+11878,Yojimbo,Drama,0.3,0.9,0.1,1.0
+20532,Sansho the Bailiff,Drama,0.3,0.9,0.1,1.0
+762975,Purple Hearts,Romance,0.7,0.4,0.5,0.6
+38,Eternal Sunshine of the Spotless Mind,Science Fiction,0.3,0.9,0.1,1.0
+11659,The Best of Youth,Drama,0.3,0.9,0.1,1.0
+655,"Paris, Texas",Drama,0.3,0.9,0.1,1.0
+2457,Children of Paradise,Drama,0.3,0.9,0.1,1.0
+698687,Transformers One,Animation,0.3,0.9,0.1,1.0
+12445,Harry Potter and the Deathly Hallows: Part 2,Fantasy,0.3,0.9,0.1,1.0
+406,La Haine,Drama,0.3,0.9,0.1,1.0
+755812,"Miraculous World: New York, United HeroeZ",Animation,0.3,0.9,0.1,1.0
+663558,New Gods: Nezha Reborn,Animation,0.3,0.9,0.1,1.0
+149871,The Tale of The Princess Kaguya,Animation,0.3,0.9,0.1,1.0
+387,Das Boot,Drama,0.3,0.9,0.1,1.0
+705,All About Eve,Drama,0.3,0.9,0.1,1.0
+832,M,Drama,0.3,0.9,0.1,1.0
+831827,Far from the Tree,Animation,0.3,0.9,0.1,1.0
+518068,Along with the Gods: The Last 49 Days,Action,0.8,0.2,0.4,0.1
+397567,Along with the Gods: The Two Worlds,Action,0.8,0.2,0.4,0.1
+532067,KONOSUBA – God's blessing on this wonderful world! Legend of Crimson,Animation,0.3,0.9,0.1,1.0
+8392,My Neighbor Totoro,Fantasy,0.3,0.9,0.1,1.0
+7345,There Will Be Blood,Drama,0.3,0.9,0.1,1.0
+1091,The Thing,Horror,0.1,0.3,0.1,0.4
+439,La Dolce Vita,Comedy,0.9,0.1,1.0,0.0
+1064486,Memoir of a Snail,Animation,0.3,0.9,0.1,1.0
+359940,"Three Billboards Outside Ebbing, Missouri",Crime,0.3,0.9,0.1,1.0
+31439,To Live,Drama,0.3,0.9,0.1,1.0
+4348,Pride & Prejudice,Drama,0.3,0.9,0.1,1.0
+437068,A Taxi Driver,Action,0.8,0.2,0.4,0.1
+21634,Prayers for Bobby,Drama,0.3,0.9,0.1,1.0
+62,2001: A Space Odyssey,Science Fiction,0.3,0.9,0.1,1.0
+555604,Guillermo del Toro's Pinocchio,Animation,0.3,0.9,0.1,1.0
+548,Rashomon,Crime,0.3,0.9,0.1,1.0
+872585,Oppenheimer,Drama,0.3,0.9,0.1,1.0
+550776,Believe Me: The Abduction of Lisa McVey,Drama,0.3,0.9,0.1,1.0
+11423,Memories of Murder,Crime,0.3,0.9,0.1,1.0
+42229,A Special Day,Drama,0.3,0.9,0.1,1.0
+522518,A Dog's Journey,Family,0.3,0.9,0.1,1.0
+381284,Hidden Figures,Drama,0.3,0.9,0.1,1.0
+7347,Elite Squad,Drama,0.3,0.9,0.1,1.0
+11645,Ran,Action,0.8,0.2,0.4,0.1
+400608,Bo Burnham: Make Happy,Comedy,0.9,0.1,1.0,0.0
+992,Sherlock Jr.,Action,0.8,0.2,0.4,0.1
+1955,The Elephant Man,Drama,0.3,0.9,0.1,1.0
+800,The Young and the Damned,Drama,0.3,0.9,0.1,1.0
+334543,Lion,Drama,0.3,0.9,0.1,1.0
+640344,Me Against You: Mr. S's Vendetta,Family,0.3,0.9,0.1,1.0
+472454,Ayla: The Daughter of War,Drama,0.3,0.9,0.1,1.0
+120467,The Grand Budapest Hotel,Comedy,0.9,0.1,1.0,0.0
+310569,The Second Mother,Drama,0.3,0.9,0.1,1.0
+26022,My Name Is Khan,Drama,0.3,0.9,0.1,1.0
+785534,Paper Lives,Drama,0.3,0.9,0.1,1.0
+582,The Lives of Others,Drama,0.3,0.9,0.1,1.0
+823754,Bo Burnham: Inside,Comedy,0.9,0.1,1.0,0.0
+538362,On My Skin,Drama,0.3,0.9,0.1,1.0
+821,Judgment at Nuremberg,Drama,0.3,0.9,0.1,1.0
+106646,The Wolf of Wall Street,Crime,0.3,0.9,0.1,1.0
+638507,How to Train Your Dragon: Homecoming,Animation,0.3,0.9,0.1,1.0
+43949,Flipped,Romance,0.7,0.4,0.5,0.6
+9277,The Sting,Comedy,0.9,0.1,1.0,0.0
+838240,Robot Dreams,Animation,0.3,0.9,0.1,1.0
+204,The Wages of Fear,Drama,0.3,0.9,0.1,1.0
+147,The 400 Blows,Drama,0.3,0.9,0.1,1.0
+279,Amadeus,History,0.3,0.9,0.1,1.0
+8422,Rocco and His Brothers,Drama,0.3,0.9,0.1,1.0
+610461,"Veinteañera, divorciada y fantástica",Comedy,0.9,0.1,1.0,0.0
+938,For a Few Dollars More,Western,0.3,0.9,0.1,1.0
+521,Dial M for Murder,Thriller,0.3,0.9,0.1,1.0
+347688,Scooby-Doo! and Kiss: Rock and Roll Mystery,Family,0.3,0.9,0.1,1.0
+1244492,Look Back,Animation,0.3,0.9,0.1,1.0
+110416,Song of the Sea,Family,0.3,0.9,0.1,1.0
+55960,"Toto, Peppino, and the Hussy",Comedy,0.9,0.1,1.0,0.0
+307,"Rome, Open City",Drama,0.3,0.9,0.1,1.0
+641,Requiem for a Dream,Crime,0.3,0.9,0.1,1.0
+28178,Hachi: A Dog's Tale,Drama,0.3,0.9,0.1,1.0
+673,Harry Potter and the Prisoner of Azkaban,Adventure,0.3,0.9,0.1,1.0
+962232,Beyond the Universe,Romance,0.7,0.4,0.5,0.6
+14,American Beauty,Drama,0.3,0.9,0.1,1.0
+515001,Jojo Rabbit,Comedy,0.9,0.1,1.0,0.0

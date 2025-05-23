@@ -7,7 +7,7 @@ import os
 load_dotenv()
 
 API_KEY =  os.getenv("API_KEY")
-CSV_FILENAME = "film_real_emozioni.csv"
+CSV_FILENAME = "./apps/backend/film_real_emozioni.csv"
 
 GENRE_TO_EMOTION = {
     "Comedy":    {"felicità": 0.9, "tristezza": 0.1, "voglia_ridere": 1.0, "voglia_piangere": 0.0},
@@ -48,17 +48,19 @@ genre_map = get_genre_map()
 print(genre_map)
 
 # Scarica nuova pagina (modifica qui la pagina)
-new_page = 7
-df_new = get_movies(genre_map, page=new_page)
+pages = 15
 
-# Leggi CSV esistente se c'è
-if os.path.exists(CSV_FILENAME):
-    df_existing = pd.read_csv(CSV_FILENAME)
-    df_combined = pd.concat([df_existing, df_new], ignore_index=True)
-    df_combined = df_combined.drop_duplicates(subset=["film"])
-else:
-    df_combined = df_new
+for page in range(1,pages):
+    df_new = get_movies(genre_map, page=page)
 
-# Salva di nuovo
-df_combined.to_csv(CSV_FILENAME, index=False)
-print(f"✅ Aggiunta pagina {new_page} al CSV esistente ({len(df_combined)} film totali).")
+    # Leggi CSV esistente se c'è
+    if os.path.exists(CSV_FILENAME):
+        df_existing = pd.read_csv(CSV_FILENAME)
+        df_combined = pd.concat([df_existing, df_new], ignore_index=True)
+        df_combined = df_combined.drop_duplicates(subset=["film"])
+    else:
+        df_combined = df_new
+
+    # Salva di nuovo
+    df_combined.to_csv(CSV_FILENAME, index=False)
+    print(f"✅ Aggiunta pagina {page} al CSV esistente ({len(df_combined)} film totali).")

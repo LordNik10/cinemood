@@ -30,7 +30,7 @@ const FilmRecommendation = ({ film }: FilmRecommendationProps) => {
             </div> */}
             <div className="flex items-center gap-1">
               <Star className="w-4 h-4 fill-yellow-400 text-yellow-400" />
-              <span>{film.vote_average}/10</span>
+              <span>{Math.round(film.vote_average)}/10</span>
             </div>
           </div>
           {/* <p className="text-purple-200 font-medium">{film.genre}</p> */}
