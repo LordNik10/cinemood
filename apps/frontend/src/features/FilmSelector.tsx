@@ -52,7 +52,7 @@ const FilmSelector = () => {
 
   const getFilm = async () => {
     setIsGenerating(true);
-    const risposta = await fetch(`${process.env.VITE_BASE_URL}/get-film`, {
+    const risposta = await fetch(`${import.meta.env.VITE_BASE_URL}/get-film`, {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
