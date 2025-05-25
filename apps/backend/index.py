@@ -26,6 +26,10 @@ import joblib
 app = Flask(__name__)
 CORS(app)
 
+@app.route('/')
+def index():
+    return "Server is running!"
+
 @app.route('/get-film', methods=['POST'])
 def get_film():
   # read a CSV file

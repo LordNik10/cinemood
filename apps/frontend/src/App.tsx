@@ -1,9 +1,12 @@
+import { ServerReady } from "./components/custom/ServerReady";
 import FilmSelector from "./features/FilmSelector";
 
 function App() {
   return (
     <div>
-      <FilmSelector />
+      <ServerReady>
+        <FilmSelector />
+      </ServerReady>
     </div>
   );
 }
