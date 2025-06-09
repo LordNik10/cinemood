@@ -20,21 +20,11 @@ const FilmRecommendation = ({ film }: FilmRecommendationProps) => {
         <div className="flex-1 space-y-3">
           <h3 className="text-2xl font-bold">{film.film_name}</h3>
           <div className="flex items-center gap-4 text-sm text-white/70">
-            {/* <div className="flex items-center gap-1">
-              <Calendar className="w-4 h-4" />
-              <span>{film.year}</span>
-            </div> */}
-            {/* <div className="flex items-center gap-1">
-              <Clock className="w-4 h-4" />
-              <span>{film.duration}</span>
-            </div> */}
             <div className="flex items-center gap-1">
               <Star className="w-4 h-4 fill-yellow-400 text-yellow-400" />
               <span>{Math.round(film.vote_average)}/10</span>
             </div>
           </div>
-          {/* <p className="text-purple-200 font-medium">{film.genre}</p> */}
-          {/* <p className="text-white/80 leading-relaxed">{film.description}</p> */}
         </div>
       </div>
     </Card>

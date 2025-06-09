@@ -23,7 +23,7 @@ export function ServerReady({ children }: { children: React.ReactNode }) {
 
   if (isLoading) {
     return (
-      <div className="flex items-center justify-center h-screen bg-gray-900">
+      <div className="flex flex-col items-center justify-center h-screen bg-gray-900">
         <div className="text-white text-lg">Server is not ready</div>
         <div className="text-white text-lg">Please wait...</div>
       </div>
