@@ -1,84 +1,80 @@
-# Turborepo starter
+# 🎬 Cinemood
 
-This Turborepo starter is maintained by the Turborepo core team.
+**Cinemood** is a web app that recommends a movie based on a few user-defined parameters using sliders.  
+These parameters are mapped to specific movie genres, and the app returns a matching title accordingly.
 
-## Using this example
+This project was built as a technical exercise to explore a full-stack architecture using a monorepo setup, API integrations, and modern deployment workflows.
 
-Run the following command:
+## 🌐 Live Demo
 
-```sh
-npx create-turbo@latest
+🔗 [cinemood-frontend.vercel.app](https://cinemood-frontend.vercel.app/)
+
+---
+
+## 🧰 Tech Stack
+
+### 🗂️ Monorepo
+
+- [Turborepo](https://turbo.build/repo): for managing the workspace efficiently
+
+### 🖼️ Frontend
+
+- **React** with TypeScript
+- Deployed on [Vercel](https://vercel.com/)
+
+### 🧠 Backend
+
+- **Python** (Flask or FastAPI – specify if needed)
+- Custom dataset built using the **free API from The Movie DB**
+- Deployed on [Render](https://render.com/)
+
+---
+
+## 🚀 Features
+
+- Simple interface with sliders to define movie preferences
+- Parameters are mapped to movie genres
+- Random movie selected from the genre
+- Uses a custom-built dataset based on The Movie DB API
+
+---
+
+## 🛠️ Project Setup
+
+> This project uses a monorepo with two apps: `apps/frontend` and `apps/backend`.
+
+### Requirements
+
+- Node.js
+- Python 3.9+
+- Yarn (for managing the monorepo)
+- Virtualenv or any compatible Python environment
+
+### 📦 Installation
+
+1. Clone the repo:
+
+```bash
+git clone https://github.com/LordNik10/cinemood.git
+cd cinemood
 ```
 
-## What's inside?
+2. Install monorepo dependencies:
 
-This Turborepo includes the following packages/apps:
-
-### Apps and Packages
-
-- `docs`: a [Next.js](https://nextjs.org/) app
-- `web`: another [Next.js](https://nextjs.org/) app
-- `@repo/ui`: a stub React component library shared by both `web` and `docs` applications
-- `@repo/eslint-config`: `eslint` configurations (includes `eslint-config-next` and `eslint-config-prettier`)
-- `@repo/typescript-config`: `tsconfig.json`s used throughout the monorepo
-
-Each package/app is 100% [TypeScript](https://www.typescriptlang.org/).
-
-### Utilities
-
-This Turborepo has some additional tools already setup for you:
-
-- [TypeScript](https://www.typescriptlang.org/) for static type checking
-- [ESLint](https://eslint.org/) for code linting
-- [Prettier](https://prettier.io) for code formatting
-
-### Build
-
-To build all apps and packages, run the following command:
-
-```
-cd my-turborepo
-pnpm build
+```bash
+yarn install
 ```
 
-### Develop
+3. Install backend dependencies:
 
-To develop all apps and packages, run the following command:
-
-```
-cd my-turborepo
-pnpm dev
-```
-
-### Remote Caching
-
-> [!TIP]
-> Vercel Remote Cache is free for all plans. Get started today at [vercel.com](https://vercel.com/signup?/signup?utm_source=remote-cache-sdk&utm_campaign=free_remote_cache).
-
-Turborepo can use a technique known as [Remote Caching](https://turborepo.com/docs/core-concepts/remote-caching) to share cache artifacts across machines, enabling you to share build caches with your team and CI/CD pipelines.
-
-By default, Turborepo will cache locally. To enable Remote Caching you will need an account with Vercel. If you don't have an account you can [create one](https://vercel.com/signup?utm_source=turborepo-examples), then enter the following commands:
-
-```
-cd my-turborepo
-npx turbo login
+```bash
+cd apps/backend
+# activate your Python environment
+pip install -r requirements.txt
 ```
 
-This will authenticate the Turborepo CLI with your [Vercel account](https://vercel.com/docs/concepts/personal-accounts/overview).
+4. Run the application from the project root:
 
-Next, you can link your Turborepo to your Remote Cache by running the following command from the root of your Turborepo:
-
+```bash
+yarn dev
 ```
-npx turbo link
-```
-
-## Useful Links
-
-Learn more about the power of Turborepo:
-
-- [Tasks](https://turborepo.com/docs/crafting-your-repository/running-tasks)
-- [Caching](https://turborepo.com/docs/crafting-your-repository/caching)
-- [Remote Caching](https://turborepo.com/docs/core-concepts/remote-caching)
-- [Filtering](https://turborepo.com/docs/crafting-your-repository/running-tasks#using-filters)
-- [Configuration Options](https://turborepo.com/docs/reference/configuration)
-- [CLI Usage](https://turborepo.com/docs/reference/command-line-reference)
